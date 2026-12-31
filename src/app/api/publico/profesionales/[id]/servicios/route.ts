@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { crearClienteSupabaseAdministrativo } from "@/lib/supabase/admin";
 
 const headers = {
-  "Access-Control-Allow-Origin": "https://nutribelen.com",
+  "Access-Control-Allow-Origin": "nutribelen.com",
   "Access-Control-Allow-Methods": "GET, OPTIONS",
   "Access-Control-Allow-Headers": "Content-Type",
 };
